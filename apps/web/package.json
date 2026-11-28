@@ -9,7 +9,7 @@
   },
   "dependencies": {
     "@hono/zod-validator": "^0.7.6",
-    "hono": "^4.10.7",
+    "hono": "^4.13.22",
     "jose": "^6.1.2",
     "lucide-react": "^0.553.0",
     "recharts": "^3.4.1",
